@@ -5,7 +5,7 @@
 
 ---
 
-# <img src="/assets/1.png" width="32"> 1. Runtime & Distributed Execution
+# <img src="/assets/1.png" width="30"> 1. Runtime & Distributed Execution
 > **Optimizes runtime scheduling and multi-GPU execution.**
 
 - **Dynamic batching**: Groups incoming requests together to improve hardware utilization.
@@ -30,7 +30,7 @@ Some intermediate states can be reused instead of recomputed.
 
 ---
 
-# <img src="/assets/3.png" width="32"> 3. Model & Algorithmic
+# <img src="/assets/3.png" width="40"> 3. Model & Algorithmic
 > **Changes what computation is performed.**
 
 - **Smaller models**: Reduces parameter count to lower compute and memory requirements.
@@ -44,7 +44,7 @@ Some intermediate states can be reused instead of recomputed.
 
 ---
 
-# <img src="/assets/4.png" width="32"> 4. Numerical Representation & Compression
+# <img src="/assets/4.png" width="34"> 4. Numerical Representation & Compression
 > **Changes how values and parameters are represented.**
 
 - **Mixed precision**: Combines multiple numerical precisions.
@@ -60,7 +60,7 @@ Some intermediate states can be reused instead of recomputed.
 
 ---
 
-# <img src="/assets/5.png" width="32"> 5. Compiler & Graph-Level Optimization
+# <img src="/assets/5.png" width="34"> 5. Compiler & Graph-Level Optimization
 > **Optimizes computation graphs and execution plans.**
 
 - **Graph capture**: Converts dynamic computation graphs into static computation graphs.
@@ -73,7 +73,7 @@ Some intermediate states can be reused instead of recomputed.
 
 ---
 
-# <img src="/assets/6.png" width="32"> 6. Kernel & Hardware Optimization
+# <img src="/assets/6.png" width="34"> 6. Kernel & Hardware Optimization
 > **Optimizes low-level operator execution on hardware.**
 
 - **Custom kernels**: Implements workload-specific kernels using CUDA, Triton, or other kernel DSLs.
@@ -92,6 +92,6 @@ Some intermediate states can be reused instead of recomputed.
 - Some optimizations matter differently for prefill and decode; prefill is often more compute-heavy, while decode is often more memory/KV-cache-bound.
 - Profiling and benchmarking help identify real bottlenecks before applying optimizations.
 - Lower theoretical FLOPs or memory usage do not always translate into faster inference on real hardware.
-- 
+
 > **Contributions and suggestions are welcome.**
 
