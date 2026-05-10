@@ -1,12 +1,12 @@
 # ML Inference Optimization Taxonomy
-> Ordered approximately from high-level system toward low-level hardware execution.
+> **Ordered approximately from high-level system toward low-level hardware execution.**
 
 ![taxonomy](/assets/ML_Inference_Optimization_Taxonomy.png)
 
 ---
 
 # <img src="/assets/1.png" width="32"> 1. Runtime & Distributed Execution
-> Optimizes runtime scheduling and multi-GPU execution.
+> **Optimizes runtime scheduling and multi-GPU execution.**
 
 - **Dynamic batching**: Groups incoming requests together to improve hardware utilization.
 - **Continuous batching**: Adds new requests to a running batch as older requests finish.
@@ -18,7 +18,7 @@
 ---
 
 # <img src="/assets/2.png" width="32"> 2. Memory & Caching
-> Optimizes how intermediate states are stored and reused during inference.
+> **Optimizes how intermediate states are stored and reused during inference.**
 
 - **KV cache**: Stores previously computed attention keys and values to avoid recomputation.
 - **Paged KV cache**: Splits KV memory into reusable pages instead of requiring one large contiguous allocations per request.
@@ -31,7 +31,7 @@ Some intermediate states can be reused instead of recomputed.
 ---
 
 # <img src="/assets/3.png" width="32"> 3. Model & Algorithmic
-> Changes what computation is performed.
+> **Changes what computation is performed.**
 
 - **Smaller models**: Reduces parameter count to lower compute and memory requirements.
 - **Distillation**: Trains a smaller model to imitate a larger one.
@@ -45,7 +45,7 @@ Some intermediate states can be reused instead of recomputed.
 ---
 
 # <img src="/assets/4.png" width="32"> 4. Numerical Representation & Compression
-> Changes how values and parameters are represented.
+> **Changes how values and parameters are represented.**
 
 - **Mixed precision**: Combines multiple numerical precisions.
   - FP32 / FP16 / BF16
@@ -61,7 +61,7 @@ Some intermediate states can be reused instead of recomputed.
 ---
 
 # <img src="/assets/5.png" width="32"> 5. Compiler & Graph-Level Optimization
-> Optimizes computation graphs and execution plans.
+> **Optimizes computation graphs and execution plans.**
 
 - **Graph capture**: Converts dynamic computation graphs into static computation graphs.
 - **Operator fusion**: Merges multiple graph operations into fewer execution steps.
@@ -74,7 +74,7 @@ Some intermediate states can be reused instead of recomputed.
 ---
 
 # <img src="/assets/6.png" width="32"> 6. Kernel & Hardware Optimization
-> Optimizes low-level operator execution on hardware.
+> **Optimizes low-level operator execution on hardware.**
 
 - **Custom kernels**: Implements workload-specific kernels using CUDA, Triton, or other kernel DSLs.
 - **Kernel fusion**: Executes multiple operations inside a single kernel.
@@ -93,5 +93,5 @@ Some intermediate states can be reused instead of recomputed.
 - Profiling and benchmarking help identify real bottlenecks before applying optimizations.
 - Lower theoretical FLOPs or memory usage do not always translate into faster inference on real hardware.
 - 
-> Contributions and suggestions are welcome.
+> **Contributions and suggestions are welcome.**
 
